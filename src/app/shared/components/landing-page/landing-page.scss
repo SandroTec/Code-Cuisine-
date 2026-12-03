@@ -177,6 +177,10 @@ footer a:hover {
     color: gainsboro;
 }
 
+.image-widescreen {
+    display: none;
+}
+
 @media (max-width: 950px) {
     .cookbook-container {
         display: flex;
@@ -225,7 +229,15 @@ footer a:hover {
 
 @media (min-width: 1600px) {
     .image-container {
-        content: url('assets/img/Visuals.png');
-        margin-top: -200px;
+        display: none;
+    }
+
+    .image-widescreen {
+        display: flex;
+        width: 480px;
+        overflow: hidden;
+        position: relative;
+        right: 0;
+        top: -20%;
     }
 }
