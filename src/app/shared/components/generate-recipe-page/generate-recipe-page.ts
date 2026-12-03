@@ -302,16 +302,6 @@ export class GenerateRecipePage {
             }
             recipeResponseValidated = true;
             await firstValueFrom(this.recipeService.getRecipes());
-            console.log(
-              'New recipes:',
-              validatedRecipes
-            );
-
-            console.log(
-              'Existing recipes:',
-              this.recipeService.allRecipes()
-            );
-            
             const newRecipes = this.recipeService.filterNewRecipes(validatedRecipes);
             if (newRecipes.length > 0) {
               await this.recipeService.saveRecipes(newRecipes);
