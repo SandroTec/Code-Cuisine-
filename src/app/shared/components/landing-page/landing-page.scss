@@ -241,3 +241,9 @@ footer a:hover {
         top: -20%;
     }
 }
+
+@media (max-height: 670px) {
+    body {
+        height: auto;
+    }
+}
